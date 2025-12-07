@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <Style>
+        .container{
+            border:solid black 1px;
+            margin:0auto;
+            box-shadow: 0px 0px 30px yellow;
+            width:400px;
+            height:300px;
+            padding-left:50px;
+            padding-top:70px;
+        }
+    </Style>
+</head>
+<body>
+    <div class="container">
+        <label>Enter num1</label>
+        <input type="number" id="num1">
+        <br></br>
+        <label>Enter num2</label>
+        <input type="number" id="num1">
+        <br></br>
+        <label>Enter 1 for -,Enter 2 for +,Enter 3 for x,Enter 4 for /</label>
+        <input type="text" id="operation">
+        <br></br>
+        <button onclick="calculate()">Calculate</button>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        function calculate(){
+            let number1 = document.getElementById('num1').value;
+             let number2 = document.getElementById('num2').value;
+              let operate = document.getElementById('operation').value;
+
+              let num1 = parseFloat(number1);
+              let num2 = parseFloat(number2);
+              let result;
+
+              if(operate==="1"){
+                result=num1-num2;
+              }
+              if(operate==="2"){
+                result=num1+num2;
+              }
+              if(operate==="3"){
+                result=num1*num2;
+              }
+              if(operate==="4"){
+                result=num1/num2;
+              }
+              else{
+                result="valid operation";
+              }
+
+              alert("The result is" + result);
+        }
+    </script>
+</body>
+</html>
